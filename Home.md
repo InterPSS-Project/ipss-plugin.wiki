@@ -42,3 +42,20 @@ ipss-plugin repository will be shown below, and the process is the same for ipss
  - In [Branch Selection] view window, select "common_lib" and click [Next]. 
 Note: Always choose the "common_lib" which means the project build path is linking to the common library Jar.
  - Check the build path of ipss.sample in the [Properties] view window to make sure all the required libs are loaded and there is no error in the [Problems] view window.
+  - commons-logging.jar - ipss.lib.3rdPty/lib/apache
+  - commons-math3-3.2.jar - ipss.lib.3rdPty/lib/apache
+  - csparsej-1.1.1.jar - ipss.lib.3rdPty/lib/sparse
+  - custom.plugin.jar.jar - ipss.lib.3rdPty/lib/plugins
+  - hazelcast-3.1.jar - ipss.lib.3rdPty/lib/cache
+  - hazelcast-client-3.1.jar - ipss.lib.3rdPty/lib/cache
+  - ieee.odm_pss.jar.jar - ipss.lib/lib/ieee
+  - ieee.odm.schema.jar.jar - ipss.lib/lib/ieee
+  - ipss_core.impl.jar - ipss.lib/lib/ipss
+  - ipss_core.jar - ipss.lib/lib/ipss
+  - ipss_plugin.jar - ipss.lib/lib/ieee
+  - org.eclipse.emf.common.jar- ipss.lib.3rdPty/lib/eclipse
+  - org.eclipse.emf.ecore.change.jar- ipss.lib.3rdPty/lib/eclipse
+  - org.eclipse.emf.ecore.jar- ipss.lib.3rdPty/lib/eclipse
+  - org.eclipse.emf.ecore.xml.jar- ipss.lib.3rdPty/lib/eclipse
+  - org.eclipse.emf.jar- ipss.lib.3rdPty/lib/eclipse
+  - spring-2.5.6.jar - ipss.lib.3rdPty/lib/spring
