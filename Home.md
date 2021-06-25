@@ -1,5 +1,7 @@
 Welcome to the ipss-plugin wiki!
 
+[InterPSS Env -Configuration](https://github.com/InterPSS-Project/ipss-common/wiki/Env-Configuration)
+
 ### How to Define User Libraries
 InterPSS core libraries and all dependent libraries (*.Jar) are stored in the following GitHub repository https://github.com/InterPSS-Project/ipss-common
 
